@@ -1,0 +1,65 @@
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Solo Tuning</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Solo Tuning Logo" class="logo">
+    <nav>
+      <button onclick="toggleLanguage()">العربية / English</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro-en">
+      <h1>Welcome to Solo Tuning</h1>
+      <p>We specialize in car tuning: Stage 1–5, DPF/EGR/SCR delete, custom chip tuning, and device sales.</p>
+      <p>Authorized dealer in Palestine for Dimsport, Autotuner, and Alientech.</p>
+    </section>
+
+    <section id="intro-ar" style="display: none; direction: rtl;">
+      <h1>مرحباً بكم في Solo Tuning</h1>
+      <p>نحن متخصصون في تعديل السيارات: من المرحلة 1 إلى 5، إزالة DPF / EGR / SCR، تعديل الشرائح، وبيع أجهزة التعديل.</p>
+      <p>وكلاء معتمدون في فلسطين لأجهزة Dimsport و Autotuner و Alientech.</p>
+    </section>
+
+    <section class="gallery">
+      <h2>Our Projects / مشاريعنا</h2>
+      <div class="images">
+<img src="images/project1.jpg" alt="Project 1">
+        <img src="images/project2.jpg" alt="Project 2">
+        <img src="images/project3.jpg" alt="Project 3">
+        <!-- Add more images -->
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Contact Us / اتصل بنا</h2>
+      <p>Solo Tuning - Jerusalem</p>
+      <p>📞 0523391134</p>
+      <p><a href="https://www.facebook.com/profile.php?id=61560227274707" target="_blank">Facebook Page</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Solo Tuning</p>
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      const en = document.getElementById('intro-en');
+      const ar = document.getElementById('intro-ar');
+      en.style.display = en.style.display === 'none' ? 'block' : 'none';
+      ar.style.display = ar.style.display === 'none' ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>
+
